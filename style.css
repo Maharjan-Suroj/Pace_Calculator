@@ -1,0 +1,68 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, sans-serif;
+    background: linear-gradient(180deg, #ede9fe 0%, #c4b5fd 100%);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+}
+
+h1{
+    font-size: 4em;
+    font-weight: bold;
+}
+.wrapper{
+    background-color: hsl(60, 44%, 95%);
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 60px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    min-height: 500px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.Input label{
+    padding: 20px;
+    font-size: 2rem;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums
+    
+}
+
+.Input input{
+    padding: 8px 12px; 
+    border-radius: 8px; 
+    border: 1px solid #ccc;
+    font-family: inherit;
+    text-decoration: none;
+    font-size: 1.5rem;
+    margin-bottom: 70px;
+    font-variant-numeric: tabular-nums
+}
+.wrapper .Pace_Result p{
+    font-size: 1.9rem;
+    background: rgba(0, 0, 0, 0.04);
+    padding: 14px 24px;
+    border-radius: 14px;
+    font-weight: 700;
+}
+
